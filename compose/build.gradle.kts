@@ -18,3 +18,12 @@ spotless {
         ktlint("1.8.0")
     }
 }
+
+// The JS and Wasm setups unpack Node and Yarn into the same folders. Kotlin runs them side by side, so on a
+// clean machine one could use a file that the other was still writing.
+val unpack = listOf("kotlinNodeJsSetup", "kotlinWasmNodeJsSetup", "kotlinYarnSetup", "kotlinWasmYarnSetup")
+tasks.configureEach {
+    val index = unpack.indexOf(name)
+    if (index >= 0) mustRunAfter(unpack.take(index))
+    if (name in setOf("kotlinNpmInstall", "kotlinWasmNpmInstall", "kotlinWasmToolingSetup")) mustRunAfter(unpack)
+}
