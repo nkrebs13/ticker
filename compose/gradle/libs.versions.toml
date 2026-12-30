@@ -1,8 +1,8 @@
 [versions]
-agp = "9.5.1"
+agp = "9.5.3"
 activity = "1.11.0"
-compose = "1.9.3"
-kotlin = "2.2.21"
+compose = "1.13.0"
+kotlin = "2.5.0"
 maven-publish = "0.37.0"
 spotless = "8.12.0"
 
