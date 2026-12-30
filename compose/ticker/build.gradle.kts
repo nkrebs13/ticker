@@ -11,7 +11,7 @@ plugins {
 }
 
 group = "io.github.nkrebs13"
-version = "1.0.0"
+version = "1.0.1"
 
 tasks.check { dependsOn("checkLegacyAbi") }
 
