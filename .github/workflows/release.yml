@@ -1,0 +1,39 @@
+name: Release
+on:
+  push: { tags: ["v*"] }
+permissions: { contents: write }
+jobs:
+  publish:
+    runs-on: macos-latest
+    env:
+      ORG_GRADLE_PROJECT_signingInMemoryKey: ${{ secrets.SIGNING_KEY }}
+      ORG_GRADLE_PROJECT_signingInMemoryKeyPassword: ${{ secrets.SIGNING_KEY_PASSWORD }}
+      ORG_GRADLE_PROJECT_mavenCentralUsername: ${{ secrets.MAVEN_CENTRAL_USERNAME }}
+      ORG_GRADLE_PROJECT_mavenCentralPassword: ${{ secrets.MAVEN_CENTRAL_PASSWORD }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { ref: gh-pages, path: pages }
+      - uses: actions/setup-java@77dd5b2ce225ea11469928ac317850245a74ae78 # v6.2.0
+        with: { distribution: temurin, java-version: 21 }
+      - uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
+      - run: grep -q "^version = \"${GITHUB_REF_NAME#v}\"$" compose/ticker/build.gradle.kts
+      - run: swift test
+      - working-directory: compose
+        run: ./gradlew check :sample:wasmJsBrowserDistribution :ticker:publishAllPublicationsToPagesRepository
+      - name: Publish the packages and the demo to GitHub Pages
+        working-directory: pages
+        run: |
+          find . -mindepth 1 -maxdepth 1 ! -name .git ! -name .nojekyll ! -name maven -exec rm -rf {} +
+          cp -R ../compose/sample/build/dist/wasmJs/productionExecutable/ .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "$GITHUB_REF_NAME"
+          git push
+      - name: Publish to Maven Central
+        if: ${{ env.ORG_GRADLE_PROJECT_mavenCentralUsername != '' }}
+        working-directory: compose
+        run: ./gradlew :ticker:publishToMavenCentral
+      - run: gh release create "$GITHUB_REF_NAME" --generate-notes
+        env: { GH_TOKEN: "${{ github.token }}" }

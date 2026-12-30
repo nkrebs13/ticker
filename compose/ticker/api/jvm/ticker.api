@@ -1,0 +1,22 @@
+public final class io/github/nkrebs13/ticker/TickerDefaults {
+	public static final field $stable I
+	public static final field INSTANCE Lio/github/nkrebs13/ticker/TickerDefaults;
+	public final fun getAnimationSpec ()Landroidx/compose/animation/core/FiniteAnimationSpec;
+}
+
+public final class io/github/nkrebs13/ticker/TickerDirection : java/lang/Enum {
+	public static final field Auto Lio/github/nkrebs13/ticker/TickerDirection;
+	public static final field Down Lio/github/nkrebs13/ticker/TickerDirection;
+	public static final field Shortest Lio/github/nkrebs13/ticker/TickerDirection;
+	public static final field Up Lio/github/nkrebs13/ticker/TickerDirection;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/nkrebs13/ticker/TickerDirection;
+	public static fun values ()[Lio/github/nkrebs13/ticker/TickerDirection;
+}
+
+public final class io/github/nkrebs13/ticker/TickerKt {
+	public static final fun Ticker (Landroidx/compose/ui/text/AnnotatedString;Landroidx/compose/ui/Modifier;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/graphics/ColorProducer;Lio/github/nkrebs13/ticker/TickerDirection;Landroidx/compose/animation/core/FiniteAnimationSpec;Landroidx/compose/runtime/Composer;II)V
+	public static final fun Ticker (Ljava/lang/Comparable;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/graphics/ColorProducer;Lio/github/nkrebs13/ticker/TickerDirection;Landroidx/compose/animation/core/FiniteAnimationSpec;Landroidx/compose/runtime/Composer;II)V
+	public static final fun Ticker (Ljava/lang/String;Landroidx/compose/ui/Modifier;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/ui/graphics/ColorProducer;Lio/github/nkrebs13/ticker/TickerDirection;Landroidx/compose/animation/core/FiniteAnimationSpec;Landroidx/compose/runtime/Composer;II)V
+}
+

@@ -1,0 +1,11 @@
+.gradle/
+.idea/
+.kotlin/
+.build/
+.swiftpm/
+build/
+kotlin-js-store/
+local.properties
+xcuserdata/
+.DS_Store
+pages/

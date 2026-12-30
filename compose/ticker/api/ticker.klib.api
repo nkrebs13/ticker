@@ -1,0 +1,32 @@
+// Klib ABI Dump
+// Targets: [iosArm64, iosSimulatorArm64, js, wasmJs]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <io.github.nkrebs13:ticker>
+final enum class io.github.nkrebs13.ticker/TickerDirection : kotlin/Enum<io.github.nkrebs13.ticker/TickerDirection> { // io.github.nkrebs13.ticker/TickerDirection|null[0]
+    enum entry Auto // io.github.nkrebs13.ticker/TickerDirection.Auto|null[0]
+    enum entry Down // io.github.nkrebs13.ticker/TickerDirection.Down|null[0]
+    enum entry Shortest // io.github.nkrebs13.ticker/TickerDirection.Shortest|null[0]
+    enum entry Up // io.github.nkrebs13.ticker/TickerDirection.Up|null[0]
+
+    final val entries // io.github.nkrebs13.ticker/TickerDirection.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<io.github.nkrebs13.ticker/TickerDirection> // io.github.nkrebs13.ticker/TickerDirection.entries.<get-entries>|<get-entries>#static(){}[0]
+
+    final fun valueOf(kotlin/String): io.github.nkrebs13.ticker/TickerDirection // io.github.nkrebs13.ticker/TickerDirection.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<io.github.nkrebs13.ticker/TickerDirection> // io.github.nkrebs13.ticker/TickerDirection.values|values#static(){}[0]
+}
+
+final object io.github.nkrebs13.ticker/TickerDefaults { // io.github.nkrebs13.ticker/TickerDefaults|null[0]
+    final val AnimationSpec // io.github.nkrebs13.ticker/TickerDefaults.AnimationSpec|{}AnimationSpec[0]
+        final fun <get-AnimationSpec>(): androidx.compose.animation.core/FiniteAnimationSpec<kotlin/Float> // io.github.nkrebs13.ticker/TickerDefaults.AnimationSpec.<get-AnimationSpec>|<get-AnimationSpec>(){}[0]
+}
+
+final val io.github.nkrebs13.ticker/io_github_nkrebs13_ticker_TickerDefaults$stableprop // io.github.nkrebs13.ticker/io_github_nkrebs13_ticker_TickerDefaults$stableprop|#static{}io_github_nkrebs13_ticker_TickerDefaults$stableprop[0]
+
+final fun <#A: kotlin/Comparable<#A>> io.github.nkrebs13.ticker/Ticker(#A, kotlin/Function1<#A, kotlin/String>, androidx.compose.ui/Modifier?, androidx.compose.ui.text/TextStyle?, androidx.compose.ui.graphics/ColorProducer?, io.github.nkrebs13.ticker/TickerDirection?, androidx.compose.animation.core/FiniteAnimationSpec<kotlin/Float>?, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int) // io.github.nkrebs13.ticker/Ticker|Ticker(0:0;kotlin.Function1<0:0,kotlin.String>;androidx.compose.ui.Modifier?;androidx.compose.ui.text.TextStyle?;androidx.compose.ui.graphics.ColorProducer?;io.github.nkrebs13.ticker.TickerDirection?;androidx.compose.animation.core.FiniteAnimationSpec<kotlin.Float>?;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){0§<kotlin.Comparable<0:0>>}[0]
+final fun io.github.nkrebs13.ticker/Ticker(androidx.compose.ui.text/AnnotatedString, androidx.compose.ui/Modifier?, androidx.compose.ui.text/TextStyle?, androidx.compose.ui.graphics/ColorProducer?, io.github.nkrebs13.ticker/TickerDirection?, androidx.compose.animation.core/FiniteAnimationSpec<kotlin/Float>?, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int) // io.github.nkrebs13.ticker/Ticker|Ticker(androidx.compose.ui.text.AnnotatedString;androidx.compose.ui.Modifier?;androidx.compose.ui.text.TextStyle?;androidx.compose.ui.graphics.ColorProducer?;io.github.nkrebs13.ticker.TickerDirection?;androidx.compose.animation.core.FiniteAnimationSpec<kotlin.Float>?;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){}[0]
+final fun io.github.nkrebs13.ticker/Ticker(kotlin/String, androidx.compose.ui/Modifier?, androidx.compose.ui.text/TextStyle?, androidx.compose.ui.graphics/ColorProducer?, io.github.nkrebs13.ticker/TickerDirection?, androidx.compose.animation.core/FiniteAnimationSpec<kotlin/Float>?, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int) // io.github.nkrebs13.ticker/Ticker|Ticker(kotlin.String;androidx.compose.ui.Modifier?;androidx.compose.ui.text.TextStyle?;androidx.compose.ui.graphics.ColorProducer?;io.github.nkrebs13.ticker.TickerDirection?;androidx.compose.animation.core.FiniteAnimationSpec<kotlin.Float>?;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){}[0]
+final fun io.github.nkrebs13.ticker/io_github_nkrebs13_ticker_TickerDefaults$stableprop_getter(): kotlin/Int // io.github.nkrebs13.ticker/io_github_nkrebs13_ticker_TickerDefaults$stableprop_getter|io_github_nkrebs13_ticker_TickerDefaults$stableprop_getter(){}[0]
