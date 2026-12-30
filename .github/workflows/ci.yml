@@ -24,7 +24,8 @@ jobs:
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - run: swift -e 'import AppKit; print("DBG reduce", NSWorkspace.shared.accessibilityDisplayShouldReduceMotion, NSScreen.screens.count)'; sw_vers
+      # The runners have it on, and Ticker respects it.
+      - run: defaults write com.apple.universalaccess reduceMotion -bool false; defaults write com.apple.Accessibility ReduceMotionEnabled -bool false; killall cfprefsd; sleep 2; swift -e 'import AppKit; print("DBG reduce", NSWorkspace.shared.accessibilityDisplayShouldReduceMotion)'
       - run: swift test
       - run: >
           xcodebuild build -project swift/Sample/Sample.xcodeproj -scheme Sample
