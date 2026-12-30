@@ -33,7 +33,9 @@ implementation("io.github.nkrebs13:ticker:1.0.0")
 ```kotlin
 Ticker(
     text = "$1,234.56",
-    style = MaterialTheme.typography.displayLarge.copy(color = MaterialTheme.colorScheme.onSurface),
+    style = MaterialTheme.typography.displayLarge.copy(
+        color = MaterialTheme.colorScheme.onSurface,
+    ),
 )
 ```
 
