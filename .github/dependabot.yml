@@ -4,6 +4,10 @@ updates:
     directory: /compose
     schedule: { interval: monthly }
     groups: { all: { patterns: ["*"] } }
+    # Old on purpose: apps need at least the versions that the library is built with.
+    ignore:
+      - dependency-name: "org.jetbrains.kotlin*"
+      - dependency-name: "org.jetbrains.compose*"
   - package-ecosystem: github-actions
     directory: /
     schedule: { interval: monthly }
