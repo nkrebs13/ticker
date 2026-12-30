@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../ticker/1.0.1/ticker-1.0.1.module",
+    "group": "io.github.nkrebs13",
+    "module": "ticker",
+    "version": "1.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.9.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.animation",
+          "module": "animation-core",
+          "version": {
+            "requires": "1.9.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ticker.aar",
+          "url": "ticker-android-1.0.1.aar",
+          "size": 75972,
+          "sha512": "27f860525eebf61b481ac4a81d07677e930e172247e540b73baa377b00097b0d8d245424bad814ff8ed35ec5e2bf419e6f0b2b2602fb7aa113734cba11023540",
+          "sha256": "abd72858a2cbc2043f2b3cb4ddcce2e31cb2fb16e3038b899b746d3b96d6e57c",
+          "sha1": "720cbeb27ab70e70d1be1a1135e245c80a0b6d1b",
+          "md5": "4a847fe64a16f51701c2b4d4842e1309"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.9.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.animation",
+          "module": "animation-core",
+          "version": {
+            "requires": "1.9.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ticker.aar",
+          "url": "ticker-android-1.0.1.aar",
+          "size": 75972,
+          "sha512": "27f860525eebf61b481ac4a81d07677e930e172247e540b73baa377b00097b0d8d245424bad814ff8ed35ec5e2bf419e6f0b2b2602fb7aa113734cba11023540",
+          "sha256": "abd72858a2cbc2043f2b3cb4ddcce2e31cb2fb16e3038b899b746d3b96d6e57c",
+          "sha1": "720cbeb27ab70e70d1be1a1135e245c80a0b6d1b",
+          "md5": "4a847fe64a16f51701c2b4d4842e1309"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "ticker-android-1.0.1-sources.jar",
+          "url": "ticker-android-1.0.1-sources.jar",
+          "size": 18144,
+          "sha512": "0f6e991c9f0ea8d1e9c20c8f94f6614d3bfffbbde5642c2c3f6dbe64e05994ac9e2d33307de6876231172c316924a34e24eda088a96c1721e1454fd377711dce",
+          "sha256": "501b22c8a522f1d2be2ddc0ea494ad0bbbbf02ad013de35d03f8125e2a90c325",
+          "sha1": "dadf84f48d78df6b65b68b2ffcc9dff2220c1a2d",
+          "md5": "56bbdd85b67c4516e62a2edb2b04595d"
+        }
+      ]
+    }
+  ]
+}

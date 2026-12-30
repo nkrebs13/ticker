@@ -1,0 +1,178 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../ticker/1.0.1/ticker-1.0.1.module",
+    "group": "io.github.nkrebs13",
+    "module": "ticker",
+    "version": "1.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.9.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.animation",
+          "module": "animation-core",
+          "version": {
+            "requires": "1.9.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ticker-iosArm64Main-1.0.1.klib",
+          "url": "ticker-iosarm64-1.0.1.klib",
+          "size": 121258,
+          "sha512": "1e52b10a2ad166eadc26cce5361ba733eb867c61663b88022e609c1da8a0a645f8cc5ee3c82c894df7123ecbbba9ea9c5564c9116af6b2a173ccca23600a5751",
+          "sha256": "eaa4c6557de65a1a74a52497d1a8248f7e1f520dc55c6f6362a5198a90de4fcb",
+          "sha1": "d79f72a69d4a145eed0b3743e4c467885caf26f7",
+          "md5": "e647f4819301e0d552cc32537dfc1d74"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "ticker-iosarm64-1.0.1-sources.jar",
+          "url": "ticker-iosarm64-1.0.1-sources.jar",
+          "size": 18132,
+          "sha512": "0cfa04d20133cb21ed0be4393b79f382594c758729bb87ad1b08a7ba68426c4115731b8947c621458cfa85112216baa83c605b545271fbb9576def99a172f6ac",
+          "sha256": "436159d1350b2a18e16dcaa68fd8fbed5113ccaeade6cc02059334e726165011",
+          "sha1": "ff9af5daf4aba341e5e25229722bcd985e6d6bef",
+          "md5": "22509b8e7c043d98556a4744efa81169"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64ResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresources",
+        "org.gradle.usage": "kotlin-multiplatformresources",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.9.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.animation",
+          "module": "animation-core",
+          "version": {
+            "requires": "1.9.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ticker-1.0.1.kotlin_resources.zip",
+          "url": "ticker-iosarm64-1.0.1-kotlin_resources.kotlin_resources.zip",
+          "size": 338,
+          "sha512": "f188ab1165f20047d456deda65ece943fdb716055ff4d48142c9124b0922aed9bfac81ec57b1c65cab337f1c7a894415206a4536ea5dbe766ca2be92e78f2ccb",
+          "sha256": "e8de1a183dc8c90924256e8a60e069fe8d1fc021fe992ce0d58af1e5b11e8ae4",
+          "sha1": "75ba5373bd26268146e9579f9d7191d2d72bdd3d",
+          "md5": "15fba0f2d27177b5dbd3a0c999cd3de1"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.9.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.animation",
+          "module": "animation-core",
+          "version": {
+            "requires": "1.9.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ticker-iosarm64-1.0.1-metadata.jar",
+          "url": "ticker-iosarm64-1.0.1-metadata.jar",
+          "size": 2364,
+          "sha512": "1354e1266b484a3ac91eb137f5b83f73109796dd19d1f42541a206c95ba892f95d3c431f21f115ba0aab6120898532d379c5720da3509d1a27e8d62334c41c0c",
+          "sha256": "878afc25c043f0e596079e497fef5b70536dd3f14a396bcfa883da4df610a730",
+          "sha1": "5948b1c5aa5a7442d7998e4e9265c536b3cb121f",
+          "md5": "7ec5c841b38a97dfbb5e9408e72cd467"
+        }
+      ]
+    }
+  ]
+}
