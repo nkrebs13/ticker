@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../ticker/1.0.0/ticker-1.0.0.module",
+    "group": "io.github.nkrebs13",
+    "module": "ticker",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.9.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.animation",
+          "module": "animation-core",
+          "version": {
+            "requires": "1.9.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ticker-jvm-1.0.0.jar",
+          "url": "ticker-jvm-1.0.0.jar",
+          "size": 78886,
+          "sha512": "1cc60f5a17e4735d0fdc5a625fd59c42f55cc41a9481bd929cbf7f529f9cd30f7ad1dfe641b53c0c5520c14f5a1c64ac92b224e40724a75d0eab912e97be914c",
+          "sha256": "92e7d36ec3d1aaf24c64b0dda1bcec3003bb7b9c3277fa33d19c9449e008acea",
+          "sha1": "f2ae1603f4b6bd0db28ba3804bb932e161c3a071",
+          "md5": "bf55aaae7c6fdd10280c2f753944a7e7"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.9.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.animation",
+          "module": "animation-core",
+          "version": {
+            "requires": "1.9.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ticker-jvm-1.0.0.jar",
+          "url": "ticker-jvm-1.0.0.jar",
+          "size": 78886,
+          "sha512": "1cc60f5a17e4735d0fdc5a625fd59c42f55cc41a9481bd929cbf7f529f9cd30f7ad1dfe641b53c0c5520c14f5a1c64ac92b224e40724a75d0eab912e97be914c",
+          "sha256": "92e7d36ec3d1aaf24c64b0dda1bcec3003bb7b9c3277fa33d19c9449e008acea",
+          "sha1": "f2ae1603f4b6bd0db28ba3804bb932e161c3a071",
+          "md5": "bf55aaae7c6fdd10280c2f753944a7e7"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "ticker-jvm-1.0.0-sources.jar",
+          "url": "ticker-jvm-1.0.0-sources.jar",
+          "size": 18088,
+          "sha512": "c425be2b4a26b190f1bda36fc88beb4be508a09c3b7e7cfc97cabf1404e6a290a6b4805d0fb7c085bd2598e13c662a51da70c62de4232d46954504a60735b76c",
+          "sha256": "60cfc32ca67531a868988417a627346b39d9f4534cd1524bcb0d23b7c22c3625",
+          "sha1": "adfbbd12c37a03bb5bce74ec0861c8acf6ddd2cb",
+          "md5": "7031f3f125bd247298923b770150e8d1"
+        }
+      ]
+    }
+  ]
+}

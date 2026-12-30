@@ -1,0 +1,176 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../ticker/1.0.0/ticker-1.0.0.module",
+    "group": "io.github.nkrebs13",
+    "module": "ticker",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "wasmJsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.9.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.animation",
+          "module": "animation-core",
+          "version": {
+            "requires": "1.9.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ticker-wasm-js-1.0.0.klib",
+          "url": "ticker-wasm-js-1.0.0.klib",
+          "size": 118121,
+          "sha512": "115801750633ad8fd1d1d9356f151a32be1daca82fe14d444ea571c298df1510b66a3370024057f5ec947e99d67f09bb425da187f8fc9b4d04ee44186ace5cb6",
+          "sha256": "714d969c6d37a6439abab88878ca927a52402848ad43e47e5cbe79ca0a4d7374",
+          "sha1": "3d54ebc4c7d89c852239e557240cefb26afb7ff2",
+          "md5": "012bda85afe2067ffd1c4bbd132ab374"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.9.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.animation",
+          "module": "animation-core",
+          "version": {
+            "requires": "1.9.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ticker-wasm-js-1.0.0.klib",
+          "url": "ticker-wasm-js-1.0.0.klib",
+          "size": 118121,
+          "sha512": "115801750633ad8fd1d1d9356f151a32be1daca82fe14d444ea571c298df1510b66a3370024057f5ec947e99d67f09bb425da187f8fc9b4d04ee44186ace5cb6",
+          "sha256": "714d969c6d37a6439abab88878ca927a52402848ad43e47e5cbe79ca0a4d7374",
+          "sha1": "3d54ebc4c7d89c852239e557240cefb26afb7ff2",
+          "md5": "012bda85afe2067ffd1c4bbd132ab374"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "files": [
+        {
+          "name": "ticker-wasm-js-1.0.0-sources.jar",
+          "url": "ticker-wasm-js-1.0.0-sources.jar",
+          "size": 18171,
+          "sha512": "347331777decaacdb77e29f04e33e6b7e1b4bb0725a2aa9f419ac6d499020fb9fa8add59eb01c49bff5b76e725cd69e1a5de517ff2cc20c7d65751ecec5e60aa",
+          "sha256": "38ff6343112ca31e14df61d1491fa8d61605d16d5952ac8912646e216ae3073c",
+          "sha1": "51feae1b747d31c4a76b984bf98134397ce12fa7",
+          "md5": "d8c83f5d7a8dc97e04a584cf30b8574d"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresourcesjs",
+        "org.gradle.usage": "kotlin-multiplatformresourcesjs",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.9.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.animation",
+          "module": "animation-core",
+          "version": {
+            "requires": "1.9.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ticker-1.0.0.kotlin_resources.zip",
+          "url": "ticker-wasm-js-1.0.0-kotlin_resources.kotlin_resources.zip",
+          "size": 338,
+          "sha512": "f188ab1165f20047d456deda65ece943fdb716055ff4d48142c9124b0922aed9bfac81ec57b1c65cab337f1c7a894415206a4536ea5dbe766ca2be92e78f2ccb",
+          "sha256": "e8de1a183dc8c90924256e8a60e069fe8d1fc021fe992ce0d58af1e5b11e8ae4",
+          "sha1": "75ba5373bd26268146e9579f9d7191d2d72bdd3d",
+          "md5": "15fba0f2d27177b5dbd3a0c999cd3de1"
+        }
+      ]
+    }
+  ]
+}
