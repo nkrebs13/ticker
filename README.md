@@ -21,13 +21,7 @@ Ticker shows a number and rolls its digits when the number changes, like an odom
 ## Android
 
 ```kotlin
-// settings.gradle.kts, in dependencyResolutionManagement
-repositories {
-    maven("https://nkrebs13.github.io/ticker/maven")
-}
-
-// build.gradle.kts
-implementation("io.github.nkrebs13:ticker:1.0.0")
+implementation("io.github.nkrebs13:ticker:1.0.1")
 ```
 
 ```kotlin
