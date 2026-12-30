@@ -18,9 +18,13 @@ jobs:
       - run: ./gradlew check
       - run: ./gradlew :sample:android:assembleRelease
   swiftui:
-    runs-on: macos-latest
+    strategy:
+      fail-fast: false
+      matrix: { os: [macos-15, macos-latest] } # The SwiftUI of iOS 18 and of the latest iOS.
+    runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: swift -e 'import AppKit; print("DBG reduce", NSWorkspace.shared.accessibilityDisplayShouldReduceMotion, NSScreen.screens.count)'; sw_vers
       - run: swift test
       - run: >
           xcodebuild build -project swift/Sample/Sample.xcodeproj -scheme Sample
